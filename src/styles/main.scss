@@ -1,0 +1,43 @@
+@use 'hero';
+
+.button {
+
+            background-color: #d6c9c9;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 10px;
+            transition: background-color 0.3s;
+
+            &:hover {
+                background-color: #b0a4a4;
+            }
+
+            b {
+                font-size: 18px;
+                display: block;
+            }
+        }
+
+.infos-bar {
+    padding: 16px 24px;
+    margin-top: 50px;
+    background-color: #543955;
+    font-family: 'Quicksand', sans-serif;
+    
+
+    &__infos {
+        display: flex;
+        gap: 40px;
+        list-style: none;
+        color: aliceblue;
+        font-size: 20px;
+        justify-content: center;}
+
+        &__item {
+            font-size: 14px;
+            color: #d6c9c9;
+            
+    }
+}

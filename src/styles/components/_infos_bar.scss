@@ -1,0 +1,21 @@
+.infos-bar {
+    padding: 16px 24px;
+    background-color: #543955;
+
+
+    &__infos {
+        display: flex;
+        gap: 40px;
+
+        &__item {
+            font-size: 14px;
+            color: #752a2a;
+            
+
+            b {
+                font-size: 18px;
+                display: block;
+            }
+        }
+    }
+}
